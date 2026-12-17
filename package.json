@@ -1,0 +1,9 @@
+{
+  "name": "la-pile-de-noel",
+  "version": "1.0.0",
+  "description": "La Pile de Noël : jeu de cadeaux qui tombent et tour de cadeaux, en Phaser 3",
+  "private": true,
+  "scripts": {
+    "start": "npx --yes http-server . -p 8080 -c-1 -o"
+  }
+}
